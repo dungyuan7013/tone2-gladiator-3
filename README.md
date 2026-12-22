@@ -62,3 +62,4 @@ Learn to assign one macro to morph position on day one and stop there. That sing
 Tone2 and Gladiator are trademarks of Tone2 Audiosoftware. This page is an independent write-up and is not affiliated with or endorsed by the vendor. Version behavior may differ between releases.
 
 <!-- m:85f26f756a -->
+
